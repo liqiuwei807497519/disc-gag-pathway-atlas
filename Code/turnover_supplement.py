@@ -1,0 +1,50 @@
+from age_figures import *
+def draw(p):
+    dd=source_donors();f=slot(p,'a',dd,'Age and archived severity in the five human RNA cohorts with age information. Each mark is a source donor profile; minor vertical offsets separate the five series. Severity categories retain their definitions within each source.')
+    a=layer(f,[.18,.22,.76,.50])
+    for i,(co,w)in enumerate(dd.groupby('source')):
+        a.scatter(w.age,w.severity+i*.07,s=14,fc=PALETTE[i],ec='white',lw=.3,label=short(co))
+    a.set(xlabel='Recorded age (years)',ylabel='Source severity');a.legend(fontsize=5.6,ncol=3,loc='lower center',bbox_to_anchor=(.50,1.01),handlelength=.4,labelspacing=.12,columnspacing=.45)
+    d=dset('Cohort age associations');m=d.pivot(index='gene',columns='source',values='within_grade_rho');f=slot(p,'b',d,'Within-severity age associations for the 16 available matrix and biosynthetic transcripts. Each tile is a within-cohort rank correlation with both ranks centred in severity strata; grey is unevaluable. Gene–cohort permutation results and leave-one-profile limits are supplied.')
+    a=layer(f,[.11,.30,.78,.55]);im=cells(a,m.T,list(m.index),[short(x)for x in m.columns],(-1,1));plt.setp(a.get_xticklabels(),rotation=48,ha='right',rotation_mode='anchor',fontsize=5.6);norm_key(f,[.43,.105,.25,.02],-1,1,BAL,None)
+    d=dset('Reference marker LD');m=d.assign(pair=d.variant_1.str.replace('rs','')+'/'+d.variant_2.str.replace('rs','')).pivot(index='reference_panel',columns='pair',values='r_squared')
+    f=slot(p,'c',d,'Phased reference r² for all three marker pairs. Columns show rs4148932/rs4148941, rs4148932/rs1871452 and rs4148941/rs1871452, as keyed in the data file and by the last four digits on the axis.')
+    a=layer(f,[.21,.25,.73,.58]);im=cells(a,m,[x.split('/')[0][-4:]+' / '+x.split('/')[1][-4:]for x in m.columns],m.index,(0,1),SEA);plt.setp(a.get_xticklabels(),rotation=27,ha='right',rotation_mode='anchor');scalebar(f,im,[.34,.895,.36,.022],[0,1],None);txt(f,.76,.885,'r²',fontsize=5.6)
+    d=dset('MVP aligned stratum effects');f=slot(p,'d',d,'Aligned log odds per FinnGen alternate allele across the eligible MVP ancestry stratum records for the frozen 39 regional representatives. Grey marks absent or ineligible effects. Variants are ordered by median available log odds. Colour saturates at ±0.12.')
+    m=d.pivot(index='variant',columns='ancestry',values='beta');all_slots=pd.read_csv(OUT/'MVP39_Phe_722_EUR.tsv',sep='\t').FinnGen_representative
+    m=m.reindex(all_slots);m=m.loc[m.median(axis=1).sort_values().index,['EUR','AFR','AMR']];a=layer(f,[.12,.26,.83,.56]);im=cells(a,m.T,None,m.columns,(-.12,.12));a.set_xlabel('39 selected representatives');norm_key(f,[.37,.12,.32,.022],-.12,.12,BAL,None)
+    d=dset('Regional age chemistry').query("endpoint=='ratio'");f=slot(p,'e',d,'Published 6S:4S ratios across age strata in Martins and Liu. Each connected pair represents stratum summaries for one anatomical region within one study. The juvenile Liu estimate is from one donor.')
+    a=layer(f,[.19,.25,.75,.60])
+    for i,r in enumerate(d.itertuples()):
+        x=i;co=RED if r.region=='NP'else TEAL;a.vlines(x,r.younger_value,r.older_value,colors=co,lw=1.3);a.scatter(x,r.younger_value,fc='white',ec=co,s=18);a.scatter(x,r.older_value,c=co,s=15)
+    a.set(xticks=range(len(d)),xticklabels=[r.study[0]+'·'+r.region.replace('Anterior ','a').replace('Posterior ','p')for r in d.itertuples()],ylabel='6S:4S');a.tick_params(labelsize=5.6);txt(f,.24,.88,'○ Younger    ● Older',fontsize=5.7)
+    d=dset('Purified linker capacities');f=slot(p,'f',d,'Relative upstream input under a sole-limiting-step assumption. The ratios use fitted activities on unmodified versus phosphorylated acceptor at the same concentration for purified B3GALT6 or B3GAT3. Absolute rates remain assay-specific.')
+    a=layer(f,[.22,.24,.71,.60])
+    for i,(name,g)in enumerate(d.groupby('enzyme')):a.plot(g.acceptor_uM,g.relative_supply_if_sole_limiting_step,marker=['o','D'][i],ms=3,color=[TEAL,RED][i],label=name)
+    a.set(yscale='log',xlabel='Acceptor (µM)',ylabel='Unmodified / phosphorylated');a.legend(fontsize=5.6)
+    d=dset('Turnover parameter grid');q=d[(d.initial_ratio>10)&np.isclose(d.loss4_over_loss6,145/16.9)&np.isclose(d.factor_6,.75)];f=slot(p,'g',q,'Model phase diagram for the L2/3 AF starting composition, a 25% reduction in effective 6S capacity and the HYAL1 loss-ratio scenario. The contour is the analytic chain-input threshold for absolute 6S to increase. Above it, 6S amount can rise despite a falling 6S:4S ratio.')
+    a=layer(f,[.14,.24,.78,.61]);out=q.groupby('factor_4').threshold_supply_for_increased_6S.first()
+    a.fill_between(out.index,out,2.3,fc='#F6C7D4');a.fill_between(out.index,.65,out,fc='#D5EAE4');a.plot(out.index,out,c=INK,lw=1.4);a.scatter(q.factor_4,q.supply,c=np.where(q.decoupled,RED,TEAL),s=13,ec='white',lw=.3);a.set(xlabel='Relative 4S capacity',ylabel='Relative chain input',ylim=(.65,2.28));txt(f,.16,.9,'6S falls',color=TEAL);txt(f,.58,.9,'6S rises; ratio falls',color=RED)
+    z=dset('Turnover trajectories');q=z[(z.scenario=='Input and 4S capacity ×1.5')];f=slot(p,'h',q,'Modelled time course of 6S:4S, divided by its initial value, after a 25% 6S-capacity reduction with 1.5-fold 4S capacity and precursor input. Loss-rate ratios are equal loss, the HYAL1 assay ratio and the SPAM1 assay ratio.')
+    a=layer(f,[.23,.26,.72,.59])
+    for i,(h,sub)in enumerate(q.groupby('loss4_over_loss6')):a.plot(sub.dimensionless_time_k4t,sub.relative_ratio,c=PALETTE[i],label=f'{h:.2g}')
+    a.set(xlabel='Model time · k₄t',ylabel='Relative 6S:4S');a.legend(title='k₄/k₆',fontsize=5.6,title_fontsize=5.6)
+    st=dset('Turnover steady states');q=st[st.scenario.isin(['Pool clamped','Input unchanged','Input and 4S capacity ×1.5'])];f=slot(p,'i',q,'Change in labelled-mixture half-time at the new steady-state composition. The mixture survival is the sum of two exponential survival functions weighted by the 4S and 6S pool shares. Each value is normalized to the unperturbed mixture with the same loss constants.')
+    a=layer(f,[.21,.26,.74,.58])
+    for i,(k,g)in enumerate(q.groupby('scenario')):a.plot(g.loss4_over_loss6,g.relative_mixture_half_time,marker=['s','o','D'][i],ms=3,c=PALETTE[i],label={'Pool clamped':'Clamp','Input unchanged':'Input 1×','Input and 4S capacity ×1.5':'Input 1.5×'}[k])
+    a.set(xlabel='Loss-rate ratio k₄/k₆',ylabel='Relative half-time');a.legend(fontsize=5.6)
+    d=dset('Human aggrecan turnover');f=slot(p,'j',d,'Independent human-disc A1 aggrecan half-lives reported by Sivan et al. using aspartic-acid racemization. Bars extend by the published plus/minus values. Units are years for bulk A1 aggrecan; the model has a separate dimensionless time scale.')
+    a=layer(f,[.22,.26,.73,.55]);labs=[]
+    for i,r in enumerate(d.itertuples()):
+        a.errorbar(i,r.reported_A1_half_life_years,yerr=r.reported_plus_minus_years,fmt='o',ms=4,c=TEAL if r.region=='NP' else BLUE,capsize=2);labs.append(r.tissue_status[:3]+'·'+r.region)
+    a.set(xticks=range(4),xticklabels=labs,ylabel='A1 half-life (years)',ylim=(0,17));a.tick_params(labelsize=5.6);txt(f,.20,.89,'Human A1 aggrecan',fontsize=5.8)
+    d=dset('Conditional swelling grid');q=d[np.isclose(d.loss4_over_loss6,145/16.9)&(d.restraint_kPa==300)&(d.reference_FCD_M==.2)&d.scenario.isin(['Pool clamped','Input unchanged','Input and 4S capacity ×1.5'])]
+    f=slot(p,'k',q,'Ideal fixed-water Donnan pressure across three assumed shares of baseline fixed charge attributable to the modelled products. Reference concentration is 0.2 mol charge/L, monovalent bath salt 0.15 M and temperature 310.15 K. All curves are scenarios.')
+    a=layer(f,[.20,.25,.75,.61])
+    for i,(nm,w)in enumerate(q.groupby('scenario')):a.plot(w.charge_fraction_in_model,w.fixed_water_pressure_kPa,c=PALETTE[i],marker='o',ms=3,label={'Pool clamped':'Clamp','Input unchanged':'Input 1×','Input and 4S capacity ×1.5':'Input 1.5×'}[nm])
+    a.set(xlabel='Modelled fraction of fixed charge',ylabel='Ideal pressure (kPa)');a.legend(fontsize=5.6,ncol=1)
+    q=d[np.isclose(d.loss4_over_loss6,145/16.9)&(d.reference_FCD_M==.2)&d.scenario.eq('Input and 4S capacity ×1.5')];f=slot(p,'l',q,'Conditional water-volume ratio under an assumed linear mechanical restraint. Each curve uses a different restraint modulus in kPa and the specified baseline charge share. These are equilibrium model outputs for a prescribed bath; tissue hydration was not measured.')
+    a=layer(f,[.2,.25,.75,.61])
+    for i,(k,w)in enumerate(q.groupby('restraint_kPa')):a.plot(w.charge_fraction_in_model,w.relative_water_volume,color=PALETTE[i],marker='D',ms=3,label=f'{k:g} kPa')
+    a.set(xlabel='Modelled fraction of fixed charge',ylabel='Water volume / baseline');a.legend(fontsize=5.6)
+
