@@ -1,0 +1,273 @@
+figure	panel	source	tag	supplement_3_worksheet	width_mm	height_mm
+1	a	Source/Population panel values/Figure 1b.tsv	1a	Figure 1a	43.9485294117647	31.12263431120087
+1	b	Source/Redrawn panels/Figure 1l.tsv	1b	Figure 1b	44.97058823529412	31.12263431120087
+1	c	Source/Population panel values/Figure 1c.tsv	1c	Figure 1c	50.080882352941174	31.12263431120087
+1	d	Source/Population endpoints.tsv	1d	Figure 1d	41.0	72.13812960727171
+1	e	Source/Atlas display tables/1a country rate register.tsv | Source/NaturalEarth10m_v5.1.2.geojson	1e	Figure 1e	139.0	118.48920863309351
+1	f	Source/Population panel values/Figure 1e.tsv	1f	Figure 1f	41.0	41.01549529607084
+1	g	Source/Population panel values/Figure 1h.tsv	1g	Figure 1g	41.0	36.45821804095185
+1	h	Source/Panel data/Figure 1m.tsv	1h	Figure 1h	95.66470588235295	32.280685820454835
+1	i	Source/Panel data/Figure 1n.tsv	1i	Figure 1i	84.33529411764705	32.280685820454835
+1	j	Source/Atlas display tables/1i ranked caseload spokes.tsv	1j	Figure 1j	59.279411764705884	51.87105718533479
+1	k	Source/Redrawn panels/Figure 1f.tsv	1k	Figure 1k	120.72058823529412	28.293303919273512
+1	l	Source/Redrawn panels/Figure 1g.tsv	1l	Figure 1l	120.72058823529412	23.57775326606125
+1	m	Source/Population panel values/Figure 1j.tsv	1m	Figure 1m	59.279411764705884	29.236414049915993
+1	n	Source/Population panel values/Figure 1k.tsv	1n	Figure 1n	120.72058823529412	29.236414049915993
+1	o	Source/Edition/1o.tsv	1o	Figure 1o	180.0	36.0
+2	a	Source/Population panel values/Figure 2a.tsv	2a	Figure 2a	103.12878787878788	44.140030904996586
+2	b	Source/Population panel values/Figure 2b.tsv	2b	Figure 2b	76.87121212121212	19.155107751224936
+2	c	Source/Population panel values/Figure 2e.tsv	2c	Figure 2c	76.87121212121212	24.98492315377165
+2	d	Source/Population endpoints.tsv	2d	Figure 2d	41.0	79.50625899280575
+2	e	Source/Redrawn panels/Figure 2c.tsv	2e	Figure 2e	139.0	120.46402877697841
+2	f	Source/Population panel values/Figure 2h.tsv	2f	Figure 2f	41.0	40.957769784172655
+2	g	Source/Panel data/Figure 2m.tsv	2g	Figure 2g	75.75	30.10683240029485
+2	h	Source/Redrawn panels/Figure 2n.tsv	2h	Figure 2h	104.25	30.10683240029485
+2	i	Source/Population panel values/Figure 2j.tsv	2i	Figure 2i	58.901515151515156	39.97587704603467
+2	j	Source/Redrawn panels/Figure 2f.tsv	2j	Figure 2j	121.09848484848484	17.489446207640157
+2	k	Source/Redrawn panels/Figure 2g.tsv	2k	Figure 2k	121.09848484848484	19.155107751224932
+2	l	Source/Population panel values/Figure 2k.tsv	2l	Figure 2l	121.09848484848484	18.32227697943256
+2	m	Source/Population panel values/Figure 2i.tsv	2m	Figure 2m	58.901515151515156	33.313230871695595
+2	n	Source/Redrawn panels/Figure 2l.tsv	2n	Figure 2n	121.09848484848484	18.32227697943256
+2	o	Source/Edition/2o.tsv	2o	Figure 2o	180.0	36.0
+3	a	Source/Redrawn panels/Figure 3k.tsv | Source/Panel values/Figure 3k.tsv	3a	Figure 3a	90.95575221238937	25.93065032725247
+3	b	Source/Song allelic readouts.tsv.gz	3b	Figure 3b	89.04424778761063	25.93065032725247
+3	c	Source/Redrawn panels/Figure 3a.tsv	3c	Figure 3c	51.0	127.67441860465118
+3	d	Source/Disease locus.tsv.gz | Source/Synovium locus.tsv.gz | Source/FIN locus LD.tsv.gz | Source/Atlas display tables/3c pairwise Finnish LD.tsv | Source/CHST3 annotation.json	3d	Figure 3d	129.0	127.67441860465118
+3	e	Source/MVP aligned loci.tsv.gz	3e	Figure 3e	36.537313432835816	38.08564266815205
+3	f	Source/Joint lead eQTL.tsv.gz	3f	Figure 3f	47.568881257429666	38.08564266815205
+3	g	Source/Redrawn panels/Figure 3e.tsv	3g	Figure 3g	52.51327433628319	38.08564266815205
+3	h	Source/Panel values/Figure 3i.tsv	3h	Figure 3h	43.38053097345133	38.08564266815205
+3	i	Source/Redrawn panels/Figure 3m.tsv	3i	Figure 3i	49.47761194029851	32.41331290906561
+3	j	Source/Redrawn panels/Figure 3n.tsv	3j	Figure 3j	60.88521991810857	32.41331290906561
+3	k	Source/Song allelic readouts.tsv.gz	3k	Figure 3k	69.63716814159292	32.41331290906561
+3	l	Source/Redrawn panels/Figure 3h.tsv	3l	Figure 3l	63.557522123893804	38.8959754908787
+3	m	Source/Redrawn panels/Figure 3j.tsv	3m	Figure 3m	62.78761061946902	38.8959754908787
+3	n	Source/Redrawn panels/Figure 3l.tsv	3n	Figure 3n	53.654867256637175	38.8959754908787
+3	o	Source/Edition/3o.tsv	3o	Figure 3o	180.0	36.0
+4	a	Source/Atlas A.tsv.gz	4a	Figure 4a	68.0	51.0
+4	b	Source/Marker dot values.tsv.gz	4b	Figure 4b	65.0	51.0
+4	c	Source/Redrawn panels/Figure 4c.tsv	4c	Figure 4c	45.0	51.0
+4	d	Source/Redrawn panels/Figure 4d.tsv | Source/Pathway atlas/Cell state tests.tsv | Source/Pathway atlas/Donor state comparisons.tsv	4d	Figure 4d	107.0	87.0
+4	e	Source/Redrawn panels/Figure 4g.tsv	4e	Figure 4e	72.0	30.0
+4	f	Source/Panel values/Figure 4i.tsv	4f	Figure 4f	72.0	28.0
+4	g	Source/Redrawn panels/Figure 4k.tsv	4g	Figure 4g	72.0	27.0
+4	h	Source/Donor verification.tsv.gz | Source/Rank correlation sensitivity.tsv.gz	4h	Figure 4h	92.0	30.0
+4	i	Source/Panel data/Figure 4l.tsv	4i	Figure 4i	48.0	30.0
+4	j	Source/Redrawn panels/Figure 4m.tsv	4j	Figure 4j	38.0	30.0
+4	k	Source/Redrawn panels/Figure 4n.tsv	4k	Figure 4k	58.0	31.0
+4	l	Source/Workbook RNA donor inputs.tsv.gz | Source/Donor rank bands.tsv.gz	4l	Figure 4l	70.0	31.0
+4	m	Source/Redrawn panels/Figure 4h.tsv	4m	Figure 4m	50.0	31.0
+4	n	Source/Panel values/Figure 4j.tsv	4n	Figure 4n	80.0	37.0
+4	o	Source/Edition/4o.tsv	4o	Figure 4o	99.0	37.0
+5	a	Source/DIPPER six spatial entries.tsv.gz | Source/Workbook Human anatomical samples.tsv.gz | Source/Lumbar spine.svg	5a	Figure 5a	51.0	41.0
+5	b	Source/Redrawn panels/Figure 5c.tsv | Source/Workbook Human anatomical samples.tsv.gz	5b	Figure 5b	128.0	41.0
+5	c	Source/Atlas display tables/5b complete spatial background.tsv | Source/Atlas display tables/5b focal matrix.tsv | Source/Protein background contrasts.tsv.gz | Source/Workbook Human anatomical samples.tsv.gz	5c	Figure 5c	117.0	70.0
+5	d	Source/Edition/MRI and CHST3 at matched sites.tsv | Source/Workbook Human anatomical samples.tsv.gz | Source/DIPPER six spatial entries.tsv.gz | Source/Workbook MRI sensitivity.tsv.gz | Source/MRI fitted band.tsv	5d	Figure 5d	62.0	45.0
+5	e	Source/Redrawn panels/Figure 5m.tsv	5e	Figure 5e	62.0	24.0
+5	f	Source/Redrawn panels/Figure 5n.tsv	5f	Figure 5f	40.0	38.0
+5	g	Source/Workbook ACAN peptide positions.tsv.gz | Source/Workbook Site annotations.tsv.gz	5g	Figure 5g	68.0	38.0
+5	h	Source/Xu human NP CHST3 values.tsv.gz	5h	Figure 5h	30.0	38.0
+5	i	Source/Joyce CHST3 specimens.tsv.gz	5i	Figure 5i	39.0	38.0
+5	j	Source/Panel values/Figure 5i.tsv	5j	Figure 5j	41.0	32.0
+5	k	Source/Workbook MRI sensitivity.tsv.gz | Source/Panel values/Figure 5j.tsv	5k	Figure 5k	53.0	32.0
+5	l	Source/Redrawn panels/Figure 5h.tsv	5l	Figure 5l	50.0	32.0
+5	m	Source/Panel values/Figure 5k.tsv	5m	Figure 5m	33.0	32.0
+5	n	Source/Panel values/Figure 5l.tsv	5n	Figure 5n	64.0	35.0
+5	o	Source/Edition/5o.tsv | Source/Xu human NP CHST3 values.tsv.gz | Source/Joyce CHST3 specimens.tsv.gz	5o	Figure 5o	115.0	35.0
+6	a	Source/Aggrecan.svg	6a	Figure 6a	180.0	24.0
+6	b	Source/Redrawn panels/Figure 6d.tsv	6b	Figure 6b	105.0	81.0
+6	c	Source/Gurr regional amounts.tsv.gz	6c	Figure 6c	74.0	39.0
+6	d	Source/Redrawn panels/Figure 6c.tsv	6d	Figure 6d	74.0	41.0
+6	e	Source/Redrawn panels/Figure 6j.tsv	6e	Figure 6e	70.0	34.0
+6	f	Source/Redrawn panels/Figure 6f.tsv	6f	Figure 6f	64.0	34.0
+6	g	Source/Panel values/Figure 6g.tsv	6g	Figure 6g	44.0	34.0
+6	h	Source/Redrawn panels/Figure 6n.tsv	6h	Figure 6h	52.0	32.0
+6	i	Source/Panel values/Figure 6l.tsv	6i	Figure 6i	41.0	32.0
+6	j	Source/Panel values/Figure 6h.tsv	6j	Figure 6j	42.0	32.0
+6	k	Source/Redrawn panels/Figure 6i.tsv	6k	Figure 6k	42.0	32.0
+6	l	Source/Human disc regional ratios.tsv.gz	6l	Figure 6l	46.0	39.0
+6	m	Source/Redrawn panels/Figure 6k.tsv | Source/Liu regional scores.tsv.gz	6m	Figure 6m	43.0	39.0
+6	n	Source/Redrawn panels/Figure 6m.tsv | Source/Liu regional loadings.tsv.gz	6n	Figure 6n	34.0	39.0
+6	o	Source/Edition/6o.tsv	6o	Figure 6o	54.0	39.0
+7	a	Source/Redrawn panels/Figure 7a.tsv	7a	Figure 7a	59.0	36.0
+7	b	Source/Redrawn panels/Figure 7b.tsv	7b	Figure 7b	56.0	36.0
+7	c	Source/Fibroblast CS chemistry.tsv.gz	7c	Figure 7c	63.0	36.0
+7	d	Source/Redrawn panels/Figure 7c.tsv	7d	Figure 7d	113.0	91.0
+7	e	Source/Redrawn panels/Figure 7d.tsv	7e	Figure 7e	66.0	42.0
+7	f	Source/Redrawn panels/Figure 7l.tsv	7f	Figure 7f	66.0	48.0
+7	g	Source/Redrawn panels/Figure 7h.tsv	7g	Figure 7g	77.0	33.0
+7	h	Source/Redrawn panels/Figure 7n.tsv	7h	Figure 7h	102.0	33.0
+7	i	Source/Acceptor means.tsv.gz | Source/Acceptor fits.tsv.gz	7i	Figure 7i	56.0	36.0
+7	j	Source/Acceptor means.tsv.gz | Source/Acceptor fits.tsv.gz	7j	Figure 7j	57.0	36.0
+7	k	Source/Panel data/Figure 7m.tsv	7k	Figure 7k	65.0	36.0
+7	l	Source/Panel values/Figure 7i.tsv	7l	Figure 7l	42.0	39.0
+7	m	Source/Panel values/Figure 7j.tsv	7m	Figure 7m	41.0	39.0
+7	n	Source/Panel values/Figure 7k.tsv	7n	Figure 7n	42.0	39.0
+7	o	Source/Edition/7o.tsv | Source/CHO full matrix.tsv.gz	7o	Figure 7o	52.0	39.0
+8	a	Source/Redrawn panels/Figure 9d.tsv	8a	Figure 8a	180.0	23.0
+8	b	Source/Redrawn panels/Figure 9a.tsv	8b	Figure 8b	120.0	84.0
+8	c	Source/Panel values/Figure 9c.tsv	8c	Figure 8c	59.0	40.0
+8	d	Source/Panel values/Figure 9f.tsv	8d	Figure 8d	59.0	43.0
+8	e	Source/Redrawn panels/Figure 9e.tsv	8e	Figure 8e	50.0	38.0
+8	f	Source/Panel values/Figure 9g.tsv	8f	Figure 8f	76.0	38.0
+8	g	Source/Redrawn panels/Figure 9h.tsv	8g	Figure 8g	52.0	38.0
+8	h	Source/Panel values/Figure 9k.tsv	8h	Figure 8h	57.0	40.0
+8	i	Source/Panel values/Figure 9i.tsv	8i	Figure 8i	50.0	40.0
+8	j	Source/Panel values/Figure 9j.tsv	8j	Figure 8j	71.0	40.0
+8	k	Source/Edition/8k.tsv | Source/GAG partner map.tsv.gz	8k	Figure 8k	44.0	28.0
+8	l	Source/Edition/8l.tsv	8l	Figure 8l	52.0	28.0
+8	m	Source/Edition/8m.tsv	8m	Figure 8m	46.0	28.0
+8	n	Source/Edition/8n.tsv	8n	Figure 8n	35.0	28.0
+8	o	Source/Edition/8o.tsv | Source/GAG partner map.tsv.gz	8o	Figure 8o	180.0	28.0
+9	a	Source/Edition/9a.tsv	9a	Figure 9a	69.0	32.0
+9	b	Source/Redrawn panels/Figure 9b.tsv	9b	Figure 9b	64.0	32.0
+9	c	Source/Edition/9c.tsv	9c	Figure 9c	45.0	32.0
+9	d	Source/Edition/9d.tsv	9d	Figure 9d	51.0	33.0
+9	e	Source/Edition/9e.tsv	9e	Figure 9e	38.0	33.0
+9	f	Source/Redrawn panels/Figure 9l.tsv	9f	Figure 9f	89.0	33.0
+9	g	Source/Redrawn panels/Figure 9m.tsv	9g	Figure 9g	64.0	35.0
+9	h	Source/Redrawn panels/Figure 9n.tsv	9h	Figure 9h	72.0	35.0
+9	i	Source/Edition/9i.tsv	9i	Figure 9i	42.0	35.0
+9	j	Source/Edition/9j.tsv | Source/Age and turnover/Conditional swelling grid.tsv	9j	Figure 9j	47.0	31.0
+9	k	Source/Edition/9k.tsv | Source/Age and turnover/Conditional swelling grid.tsv	9k	Figure 9k	46.0	31.0
+9	l	Source/Edition/9l.tsv	9l	Figure 9l	85.0	31.0
+9	m	Source/Edition/9m.tsv	9m	Figure 9m	80.0	30.0
+9	n	Source/Edition/9n.tsv	9n	Figure 9n	99.0	30.0
+9	o	Source/Edition/9o.tsv	9o	Figure 9o	97.0	83.0
+9	p	Source/Edition/9p.tsv | Source/Artwork/vector_04_disc_cutaway.svg | Source/Artwork/vector_10_np_cell_with_matrix.svg | Source/Artwork/vector_03_spine_segment.svg | Source/Age and turnover/Verified global age components.tsv | Source/Pathway atlas/Cell state tests.tsv | Source/Age and turnover/Human turnover feasibility.tsv	9p	Figure 9p	82.0	83.0
+S1	a	Source/Matched RNA differences.tsv.gz	S1a	Figure S1a	109.04	32.33326149425288
+S1	b	Source/Matched RNA differences.tsv.gz	S1b	Figure S1b	70.96	32.33326149425288
+S1	c	Source/Atlas display tables/S1e six-level reference field.tsv | Source/Protein background contrasts.tsv.gz	S1c	Figure S1c	116.0	139.14310344827584
+S1	d	Source/Explant identification check.tsv.gz	S1d	Figure S1d	35.19999999999999	95.66088362068969
+S1	e	Source/Panel data/Figure S1i.tsv	S1e	Figure S1e	28.80000000000001	95.66088362068969
+S1	f	Source/Independent NP peptides.tsv.gz	S1f	Figure S1f	64.0	63.27809421182263
+S1	g	Source/Redrawn panels/Figure S1g.tsv	S1g	Figure S1g	116.0	19.79587438423644
+S1	h	Source/Direct peptide level checks.tsv.gz	S1h	Figure S1h	68.44	29.693811576354676
+S1	i	Source/Redrawn panels/Figure S1h.tsv	S1i	Figure S1i	56.36	25.734636699507405
+S1	j	Source/Panel data/Figure S1j.tsv	S1j	Figure S1j	55.2	25.734636699507405
+S1	k	Source/Panel data/Figure S1k.tsv	S1k	Figure S1k	72.36000000000001	32.99312397372742
+S1	l	Source/Panel data/Figure S1m.tsv	S1l	Figure S1l	39.19999999999999	32.99312397372742
+S1	m	Source/Panel data/Figure S1l.tsv	S1m	Figure S1m	68.44	29.03394909688015
+S1	n	Source/Edition/S1n.tsv	S1n	Figure S1n	180.0	43.0
+S2	a	Source/Workbook RNA donor inputs.tsv.gz | Source/Donor rank bands.tsv.gz	S2a	Figure S2a	75.26315789473684	32.018852981338185
+S2	b	Source/Workbook RNA donor inputs.tsv.gz | Source/Donor rank bands.tsv.gz	S2b	Figure S2b	66.10047846889954	32.018852981338185
+S2	c	Source/Panel data/Figure S2j.tsv	S2c	Figure S2c	38.636363636363626	32.018852981338185
+S2	d	Source/Donor verification.tsv.gz | Source/Donor deletions.tsv.gz | Source/Atlas display tables/S2c omitted donor ranks.tsv	S2d	Figure S2d	130.0	124.15846153846154
+S2	e	Source/Donor verification.tsv.gz | Source/Donor deletions.tsv.gz	S2e	Figure S2e	50.0	96.99879807692308
+S2	f	Source/Panel data/Figure S2f.tsv	S2f	Figure S2f	50.0	49.498398099681395
+S2	g	Source/Redrawn panels/Figure S2e.tsv	S2g	Figure S2g	130.0	22.338734638142938
+S2	h	Source/Panel data/Figure S2g.tsv	S2h	Figure S2h	62.719298245614034	36.48659990896678
+S2	i	Source/Redrawn panels/Figure S2h.tsv	S2i	Figure S2i	75.61403508771932	34.25272644515246
+S2	j	Source/Panel data/Figure S2k.tsv	S2j	Figure S2j	41.66666666666666	34.25272644515246
+S2	k	Source/Panel data/Figure S2i.tsv	S2k	Figure S2k	78.64433811802235	37.23122439690488
+S2	l	Source/Panel data/Figure S2m.tsv	S2l	Figure S2l	38.636363636363626	37.23122439690488
+S2	m	Source/Panel data/Figure S2l.tsv	S2m	Figure S2m	62.719298245614034	34.99735093309056
+S2	n	Source/Edition/S2n.tsv	S2n	Figure S2n	180.0	43.0
+S3	a	Source/Redrawn panels/Figure S3a.tsv	S3a	Figure S3a	130.0	121.20230769230768
+S3	b	Source/H7 acceptor means.tsv.gz | Source/H7 source values.tsv.gz	S3b	Figure S3b	50.0	59.364395604395604
+S3	c	Source/H7 denominator verification.tsv.gz	S3c	Figure S3c	50.0	61.83791208791208
+S3	d	Source/Panel data/Figure S3d.tsv	S3d	Figure S3d	69.56140350877193	44.840678062678066
+S3	e	Source/Panel data/Figure S3f.tsv	S3e	Figure S3e	65.74162679425838	45.79473504273504
+S3	f	Source/Panel data/Figure S3g.tsv	S3f	Figure S3f	44.69696969696969	45.79473504273504
+S3	g	Source/Panel data/Figure S3e.tsv	S3g	Figure S3g	69.56140350877193	42.93256410256407
+S3	h	Source/Panel data/Figure S3h.tsv	S3h	Figure S3h	64.22647527910685	41.97850712250715
+S3	i	Source/Redrawn panels/Figure S3i.tsv	S3i	Figure S3i	46.21212121212122	41.97850712250715
+S3	j	Source/Redrawn panels/Figure S3j.tsv	S3j	Figure S3j	69.56140350877193	41.02445014245018
+S3	k	Source/Panel data/Figure S3k.tsv	S3k	Figure S3k	71.80223285486444	41.02445014245012
+S3	l	Source/Panel data/Figure S3l.tsv	S3l	Figure S3l	38.636363636363626	41.02445014245012
+S3	m	Source/Edition/S3m.tsv	S3m	Figure S3m	180.0	36.0
+S4	a	Source/CHO full matrix.tsv.gz | Source/Atlas display tables/S4a reference and class totals.tsv	S4a	Figure S4a	139.0	116.11942446043166
+S4	b	Source/CHO full matrix.tsv.gz	S4b	Figure S4b	41.0	54.94937050359712
+S4	c	Source/CHO full matrix.tsv.gz	S4c	Figure S4c	41.0	61.170053956834536
+S4	d	Source/Redrawn panels/Figure S4d.tsv	S4d	Figure S4d	70.5859375	44.72399223478358
+S4	e	Source/Panel data/Figure S4f.tsv	S4e	Figure S4e	58.640625	39.13349320543564
+S4	f	Source/Panel data/Figure S4l.tsv	S4f	Figure S4f	50.7734375	39.13349320543564
+S4	g	Source/Redrawn panels/Figure S4g.tsv	S4g	Figure S4g	73.14483173076923	52.55069087587074
+S4	h	Source/Panel data/Figure S4h.tsv	S4h	Figure S4h	36.269230769230774	52.55069087587074
+S4	i	Source/Panel data/Figure S4e.tsv	S4i	Figure S4i	70.5859375	48.07829165239238
+S4	j	Source/Redrawn panels/Figure S4i.tsv	S4j	Figure S4j	65.15625	49.19639145826196
+S4	k	Source/Panel data/Figure S4j.tsv	S4k	Figure S4k	44.2578125	49.19639145826196
+S4	l	Source/Panel data/Figure S4k.tsv	S4l	Figure S4l	70.5859375	48.07829165239238
+S4	m	Source/Edition/S4m.tsv	S4m	Figure S4m	180.0	36.0
+S5	a	Source/HPA ENSG00000122863.json | Source/HPA ENSG00000138801.json | Source/HPA ENSG00000149541.json | Source/HPA ENSG00000166949.json | Source/HPA ENSG00000176022.json | Source/HPA ENSG00000198682.json	S5a	Figure S5a	121.41818181818182	32.70503355704698
+S5	b	Source/Disc enzyme coverage.tsv.gz	S5b	Figure S5b	58.58181818181818	32.70503355704698
+S5	c	Source/DIPPER six spatial entries.tsv.gz | Source/Atlas display tables/S5c direct sequence field.tsv	S5c	Figure S5c	126.0	125.04999999999998
+S5	d	Source/DIPPER six spatial entries.tsv.gz	S5d	Figure S5d	54.0	62.525
+S5	e	Source/Redrawn panels/Figure S5e.tsv	S5e	Figure S5e	54.0	62.52499999999999
+S5	f	Source/Panel data/Figure S5f.tsv	S5f	Figure S5f	66.43636363636364	31.02785234899332
+S5	g	Source/Panel data/Figure S5g.tsv	S5g	Figure S5g	113.56363636363636	32.70503355704699
+S5	h	Source/Panel data/Figure S5h.tsv	S5h	Figure S5h	66.43636363636364	32.70503355704696
+S5	i	Source/Panel data/Figure S5i.tsv	S5i	Figure S5i	73.44935064935066	29.350671140939596
+S5	j	Source/Panel data/Figure S5j.tsv	S5j	Figure S5j	40.1142857142857	29.350671140939596
+S5	k	Source/Redrawn panels/Figure S5k.tsv	S5k	Figure S5k	113.56363636363636	30.189261744966444
+S5	l	Source/Panel data/Figure S5l.tsv	S5l	Figure S5l	66.43636363636364	28.512080536912748
+S5	m	Source/Edition/S5m.tsv	S5m	Figure S5m	180.0	36.0
+S6	a	Source/Redrawn panels/Figure S6a.tsv	S6a	Figure S6a	111.0	145.4108108108108
+S6	b	Source/all_exact_CS_variant_gene_matches.tsv.gz	S6b	Figure S6b	69.0	75.33331162487791
+S6	c	Source/Redrawn panels/Figure S6c.tsv	S6c	Figure S6c	29.2235294117647	97.78756630002688
+S6	d	Source/MPRA ledger.tsv.gz | Source/Atlas display tables/S6d reporter states.tsv	S6d	Figure S6d	39.7764705882353	97.78756630002688
+S6	e	Source/Redrawn panels/Figure S6e.tsv	S6e	Figure S6e	111.0	27.71006711409396
+S6	f	Source/Panel data/Figure S6f.tsv	S6f	Figure S6f	64.26315789473684	29.956829312534012
+S6	g	Source/Panel data/Figure S6i.tsv	S6g	Figure S6g	79.20743034055728	38.94387810629419
+S6	h	Source/Panel data/Figure S6j.tsv	S6h	Figure S6h	36.529411764705884	38.94387810629419
+S6	i	Source/Panel data/Figure S6g.tsv	S6i	Figure S6i	64.26315789473684	25.463304915653907
+S6	j	Source/Panel data/Figure S6k.tsv	S6j	Figure S6j	67.03095975232198	44.935243968801046
+S6	k	Source/Panel data/Figure S6l.tsv	S6k	Figure S6k	48.70588235294119	44.935243968801046
+S6	l	Source/Panel data/Figure S6h.tsv	S6l	Figure S6l	64.26315789473684	28.45898784690732
+S6	m	Source/Edition/S6m.tsv	S6m	Figure S6m	180.0	36.0
+S7	a	Source/Human tissue coverage.tsv.gz	S7a	Figure S7a	105.38181818181818	32.880921052631585
+S7	b	Source/Disc enzyme observations.tsv.gz	S7b	Figure S7b	74.61818181818182	32.880921052631585
+S7	c	Source/Direct peptide level checks.tsv.gz | Source/Atlas display tables/S7e peptide thresholds.tsv	S7c	Figure S7c	126.0	128.1
+S7	d	Source/Organelle references.tsv.gz	S7d	Figure S7d	54.0	61.78941176470587
+S7	e	Source/Paired gel cultures.tsv.gz	S7e	Figure S7e	54.0	66.31058823529412
+S7	f	Source/Redrawn panels/Figure S7f.tsv	S7f	Figure S7f	69.87272727272727	50.52434210526317
+S7	g	Source/Panel data/Figure S7h.tsv	S7g	Figure S7g	63.84155844155845	28.871052631578948
+S7	h	Source/Panel data/Figure S7j.tsv	S7h	Figure S7h	46.28571428571428	28.871052631578948
+S7	i	Source/Redrawn panels/Figure S7i.tsv	S7i	Figure S7i	71.55584415584414	34.484868421052624
+S7	j	Source/Panel data/Figure S7k.tsv	S7j	Figure S7j	38.571428571428584	34.484868421052624
+S7	k	Source/Panel data/Figure S7g.tsv	S7k	Figure S7k	69.87272727272727	38.494736842105254
+S7	l	Source/Panel data/Figure S7l.tsv	S7l	Figure S7l	110.12727272727273	25.663157894736827
+S7	m	Source/Edition/S7m.tsv	S7m	Figure S7m	180.0	43.0
+S8	a	Source/Redrawn panels/Figure S8a.tsv	S8a	Figure S8a	46.96969696969697	37.04773175542407
+S8	b	Source/Redrawn panels/Figure S8b.tsv	S8b	Figure S8b	133.03030303030303	37.04773175542407
+S8	c	Source/Redrawn panels/Figure S8c.tsv	S8c	Figure S8c	39.39393939393939	34.95069033530572
+S8	d	Source/Redrawn panels/Figure S8d.tsv	S8d	Figure S8d	72.18500797448166	34.95069033530572
+S8	e	Source/Redrawn panels/Figure S8e.tsv	S8e	Figure S8e	68.42105263157895	34.95069033530572
+S8	f	Source/Redrawn panels/Figure S8f.tsv	S8f	Figure S8f	50.0	126.6923076923077
+S8	g	Source/Redrawn panels/Figure S8g.tsv	S8g	Figure S8g	130.0	126.6923076923077
+S8	h	Source/Redrawn panels/Figure S8h.tsv	S8h	Figure S8h	46.96969696969697	32.15463510848127
+S8	i	Source/Redrawn panels/Figure S8i.tsv	S8i	Figure S8i	69.17065390749602	32.15463510848127
+S8	j	Source/Redrawn panels/Figure S8j.tsv	S8j	Figure S8j	63.859649122807014	32.15463510848127
+S8	k	Source/Redrawn panels/Figure S8k.tsv	S8k	Figure S8k	77.36842105263158	32.154635108481244
+S8	l	Source/Redrawn panels/Figure S8l.tsv	S8l	Figure S8l	102.63157894736842	32.154635108481244
+S8	m	Source/Edition/S8m.tsv	S8m	Figure S8m	180.0	36.0
+S9	a	Source/Redrawn panels/Figure S9a.tsv	S9a	Figure S9a	130.0	128.38153846153844
+S9	b	Source/Redrawn panels/Figure S9b.tsv	S9b	Figure S9b	50.0	64.19076923076922
+S9	c	Source/Redrawn panels/Figure S9c.tsv	S9c	Figure S9c	50.0	64.19076923076922
+S9	d	Source/Redrawn panels/Figure S9d.tsv	S9d	Figure S9d	102.63157894736842	36.995459459459454
+S9	e	Source/Redrawn panels/Figure S9e.tsv	S9e	Figure S9e	77.36842105263158	36.995459459459454
+S9	f	Source/Redrawn panels/Figure S9f.tsv	S9f	Figure S9f	70.70175438596492	29.880948024948054
+S9	g	Source/Redrawn panels/Figure S9g.tsv	S9g	Figure S9g	68.38915470494418	29.880948024948054
+S9	h	Source/Redrawn panels/Figure S9h.tsv	S9h	Figure S9h	40.90909090909091	29.880948024948054
+S9	i	Source/Redrawn panels/Figure S9i.tsv	S9i	Figure S9i	93.50877192982456	34.861106029106026
+S9	j	Source/Redrawn panels/Figure S9j.tsv	S9j	Figure S9j	50.127591706539064	34.861106029106026
+S9	k	Source/Redrawn panels/Figure S9k.tsv	S9k	Figure S9k	36.363636363636374	34.861106029106026
+S9	l	Source/Redrawn panels/Figure S9l.tsv	S9l	Figure S9l	66.14035087719299	29.880948024948026
+S9	m	Source/Redrawn panels/Figure S9m.tsv	S9m	Figure S9m	63.859649122807014	29.880948024948026
+S9	n	Source/Redrawn panels/Figure S9n.tsv	S9n	Figure S9n	50.0	29.880948024948026
+S9	o	Source/Edition/S9o.tsv	S9o	Figure S9o	180.0	43.0
+S10	a	Source/Rat screen.tsv.gz | Source/Atlas display tables/8b binned effect and limits.tsv	S10a	Figure S10a	108.0	120.0
+S10	b	Source/Rat components.tsv.gz	S10b	Figure S10b	72.0	120.0
+S10	c	Source/Redrawn panels/Figure 8k.tsv | Source/Rat screen.tsv.gz	S10c	Figure S10c	122.25	40.14204545454544
+S10	d	Source/Redrawn panels/Figure 8c.tsv	S10d	Figure S10d	57.75	40.14204545454544
+S10	e	Source/Redrawn panels/Figure 8j.tsv	S10e	Figure S10e	105.42857142857143	38.35795454545456
+S10	f	Source/Panel data/Figure 8m.tsv	S10f	Figure S10f	44.57142857142857	38.35795454545456
+S10	g	Source/Redrawn panels/Figure 8f.tsv	S10g	Figure S10g	30.0	38.35795454545456
+S10	h	Source/Redrawn panels/Figure 8e.tsv	S10h	Figure S10h	84.85714285714286	34.78977272727275
+S10	i	Source/Redrawn panels/Figure 8g.tsv	S10i	Figure S10i	49.39285714285714	34.78977272727275
+S10	j	Source/Panel values/Figure 8h.tsv	S10j	Figure S10j	45.75	34.78977272727275
+S10	k	Source/Verified rank of 5912 rat protein groups.tsv.gz | Source/Rat Reactome accession sets.tsv.gz | Source/Rat enrichment.tsv.gz	S10k	Figure S10k	78.42857142857143	43.71022727272725
+S10	l	Source/Redrawn panels/Figure 8i.tsv	S10l	Figure S10l	47.57142857142857	43.71022727272725
+S10	m	Source/Redrawn panels/Figure 8n.tsv	S10m	Figure S10m	28.5	43.71022727272725
+S10	n	Source/Redrawn panels/Figure 8l.tsv	S10n	Figure S10n	25.5	43.71022727272725
+S10	o	Source/Edition/S10o.tsv	S10o	Figure S10o	180.0	36.0
