@@ -1,0 +1,10 @@
+Human disc glycosaminoglycan analysis
+The Code directory contains research and plot-generation scripts. Source/Age and turnover and Source/Pathway atlas contain author-computed model and summary estimates. Public sources.tsv identifies the original providers. Human individual-level records, instrument files, commercial laboratory tables and third-party article workbooks are obtained from their owners or official repositories. The author review archive supplies the complete panel-by-panel figure-source index.
+The calculations use Python (pandas, NumPy, SciPy, Matplotlib), native MAGMA 1.10, SMR 1.3.1, scDRS 1.0.2 and coloc in R. The turnover input grid, time units and regional shared-loss assumptions accompany the scenario outputs. Unavailable phenotype and biochemical values retain their source-specific meaning. Set GAG_WORK and NP_RAW for the public datasets on the reproducing system. This deposit does not redistribute upstream software binaries or issue a licence on third-party inputs.
+
+Offline commands, run from the extracted folder:
+  python Code/public_replay.py
+  python Code/public_replay.py --figures Reproduced
+  python Code/public_replay.py --phenome-zip "Supplementary Data 6.zip"
+The first command recomputes 21 regional predictions, 18 steady states and every saved ODE time point and checks the genetics summaries. The second renders twelve individual panels. The third also rechecks both complete phenotype scans from the journal companion file. NumPy, pandas and SciPy are needed for the numerical replay. The optional graphics also use Matplotlib, lxml and PyMuPDF. Font substitution may change text layout outside the reference environment.
+Source/Edition/Publication panel index.tsv matches all 272 printed panels to Supplementary Data 3 worksheets. Relative source paths identify upstream files required for full 19-plate regeneration. Obtain the source inputs separately under provider access conditions. Author-supplied anatomy artwork belongs to the complete review version.
